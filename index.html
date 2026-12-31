@@ -3,23 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AirGuesser</title>
+<title>AirGuesser · Seattle</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<header><strong>☁ AirGuesser</strong><span>Five rounds</span></header>
+<header><strong>☁ AirGuesser</strong><span>Seattle, WA</span></header>
 <section>
 <div class="heading"><h1>What’s the AQI?</h1><span id="round"></span></div>
-<img id="scene" alt="Illustrated landscape with varying haze">
-<p>Move the slider to guess the air quality index.</p>
+<img id="scene" alt="Seattle">
+<p>Guess the daily PM2.5 AQI at Seattle’s 10th &amp; Weller monitor on the day of the photo.</p>
 <div id="value"></div>
 <input id="slider" type="range" min="0" max="300" value="100" aria-label="Air quality index guess">
 <div class="ticks"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span><span>250</span><span>300</span></div>
 <button id="action">Lock in guess →</button>
 <div id="result" role="status"></div>
 </section>
-<footer>Practice game · Illustrated scenes and sample AQI values</footer>
+<footer>
+  <a href="https://aqs.epa.gov/aqsweb/airdata/download_files.html" target="_blank" rel="noopener">EPA AirData</a>
+  · Daily readings can differ from conditions at the exact time and location of each photo.
+  <div>Photo by <a id="credit" target="_blank" rel="noopener"></a> via Wikimedia Commons ·
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Resized and cropped to fit</div>
+</footer>
 </main>
 <script src="game.js"></script>
 </body>

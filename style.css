@@ -1,1 +1,13 @@
-*{box-sizing:border-box}body{margin:0;background:#f7f5eb;color:#163d2c;font-family:system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:24px}header,.heading,.ticks{display:flex;align-items:center;justify-content:space-between}header{border-bottom:2px solid #163d2c;padding:8px 0 16px}header strong{font-size:30px;letter-spacing:-1.5px}header span,#round{font-weight:700}h1{font-size:clamp(28px,5vw,48px);letter-spacing:-2px;margin:20px 0}#scene{width:100%;display:block;border-radius:18px;aspect-ratio:2.5;object-fit:cover;background:#b7c8bb}p{margin:15px 0}#value{font-size:26px;font-weight:800;text-align:center}input{width:100%;accent-color:#176249;cursor:pointer}.ticks{font-size:13px;font-weight:600}button{background:#f6cf39;color:#163d2c;border:2px solid #163d2c;border-radius:12px;padding:12px 22px;font-size:18px;font-weight:800;cursor:pointer;margin-top:20px;box-shadow:0 3px #163d2c}button:disabled{opacity:.6;cursor:default}#result:not(:empty){margin-top:20px;padding:16px;background:#dce8d4;border-radius:12px}footer{margin-top:28px;font-size:12px;color:#42614e}
+*{box-sizing:border-box}body{margin:0;background:#f7f5eb;color:#163d2c;font-family:system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:24px}header,.heading,.ticks{display:flex;align-items:center;justify-content:space-between}header{border-bottom:2px solid #163d2c;padding:8px 0 16px}header strong{font-size:30px;letter-spacing:-1.5px}header span,#round{font-weight:700}h1{font-size:clamp(28px,5vw,48px);letter-spacing:-2px;margin:20px 0}#scene{width:100%;display:block;border-radius:18px;aspect-ratio:2.3;object-fit:cover;object-position:center 25%;background:#b7c8bb}p{margin:15px 0}#value{font-size:26px;font-weight:800;text-align:center}input{width:100%;accent-color:#176249;cursor:pointer}.ticks{font-size:13px;font-weight:600}button{background:#f6cf39;color:#163d2c;border:2px solid #163d2c;border-radius:12px;padding:12px 22px;font-size:18px;font-weight:800;cursor:pointer;margin-top:20px;box-shadow:0 3px #163d2c}button:disabled{opacity:.6;cursor:default}#result:not(:empty){margin-top:20px;padding:16px;background:#dce8d4;border-radius:12px}footer{margin-top:28px;font-size:12px;color:#42614e}
+
+#scene[src$="kerry-park.jpg"]{object-position:center 16%}
+#scene[src$="sodo-station.jpg"]{object-position:center}
+#result strong{display:block;margin-bottom:6px}
+footer{line-height:1.65}
+footer a{color:inherit;text-underline-offset:2px}
+@media(max-width:600px){
+  main{padding:16px}
+  header strong{font-size:24px}
+  #scene{aspect-ratio:1.5}
+  #round{font-size:14px}
+}
